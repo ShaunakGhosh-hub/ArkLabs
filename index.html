@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaunak's BiteFrost | Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">Bite<span>Frost</span></a>
+        <nav>
+            <a href="#hero" class="active">Home</a>
+            <a href="#games">Games</a>
+            <a href="#animations">Animations</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="menu-icon"><i class="fas fa-bars"></i></div>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="glow">Build. Play. <span class="highlight">Survive.</span></h1>
+            <p class="subtitle">Immersive indie experiences and 3D animations crafted with passion.</p>
+            <div class="cta-group">
+                <a href="#games" class="btn btn-primary">Play Now <i class="fas fa-gamepad"></i></a>
+                <a href="#animations" class="btn btn-outline">Watch Reels</a>
+            </div>
+        </div>
+        
+        <div class="scroll-down">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section class="section-container" id="games">
+        <div class="section-header">
+            <h2>Featured <span class="highlight">Projects</span></h2>
+            <p>Download and play on Windows or WebGL</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-image">
+                    <img src="assets/Cr.png" alt="Ghost Hunt Gameplay">
+                    <div class="badge">Horror</div>
+                </div>
+                <div class="card-content">
+                    <h3>Ghost Hunt</h3>
+                    <p>A survival horror adventure. Escape the mansion before midnight.</p>
+                    <div class="tech-stack">
+                        <span><i class="fab fa-unity"></i> Unity</span>
+                        <span><i class="fas fa-desktop"></i> PC</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="game-ghost.html" class="btn-sm">Details</a>
+                        <a href="#" class="btn-icon"><i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image">
+                    <img src="assets/images/survival.jpg" alt="Lost Survival Gameplay">
+                    <div class="badge">RPG</div>
+                </div>
+                <div class="card-content">
+                    <h3>Survivor</h3>
+                    <p>Resource management and crafting in a procedural world.</p>
+                    <div class="tech-stack">
+                        <span><i class="fab fa-unity"></i> Unity</span>
+                        <span><i class="fas fa-globe"></i> WebGL</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="survival.html" class="btn-sm">Details</a>
+                        <a href="#" class="btn-icon"><i class="fas fa-play"></i></a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="card-image">
+                    <img src="assets/images/deadworld.jpg" alt="Dead World Gameplay">
+                    <div class="badge">Zombie Survival</div>
+                </div>
+                <div class="card-content">
+                    <h3>Dead World</h3>
+                    <p>Fight for your life against endless hordes in this post-apocalyptic zombie thriller.</p>
+                    <div class="tech-stack">
+                        <span><i class="fab fa-unity"></i> Unity</span>
+                        <span><i class="fas fa-globe"></i> WebGL</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="dead-world.html" class="btn-sm">Details</a>
+                        <a href="#" class="btn-icon"><i class="fas fa-play"></i></a>
+                    </div>
+                </div>
+            </div>           
+
+        </div>
+    </section>
+
+    <section class="section-container" id="animations">
+        <div class="section-header">
+            <h2>3D <span class="highlight">Animations</span></h2>
+            <p>Cinematics, Rigs, and Motion Design</p>
+        </div>
+        
+        <div class="cards">
+            <div class="card video-card">
+                <div class="card-image">
+                    <img src="assets/GTA1.jpg" alt="Combat Animation">
+                    <div class="play-overlay"><i class="fas fa-play-circle"></i></div>
+                </div>
+                <div class="card-content">
+                    <h3>Combat Combo</h3>
+                    <p>Blender rig animation showcasing sword mechanics.</p>
+                    <a href="animation.html" class="btn-link">Watch Full Video &rarr;</a>
+                </div>
+            </div>
+
+            <div class="card video-card">
+                <div class="card-image">
+                    <img src="assets/images/anim2.jpg" alt="Walk Cycle">
+                    <div class="play-overlay"><i class="fas fa-play-circle"></i></div>
+                </div>
+                <div class="card-content">
+                    <h3>Character Walk Cycle</h3>
+                    <p>Standard walk and run cycle loop for game assets.</p>
+                    <a href="animation.html" class="btn-link">Watch Full Video &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h3>Shaunak's BiteFrost</h3>
+            <p>Building worlds, one pixel at a time.</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-itch-io"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Shaunak. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
