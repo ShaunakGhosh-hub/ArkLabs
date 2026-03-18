@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dead World — zombie escape · ArkLabs</title>
+   
+    <!-- fonts & icons (shared) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   
+    <!-- same CSS as survivor page (game-page.css) -->
+    <link rel="stylesheet" href="game-page.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Ark<span>Labs</span></a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#games" class="active">Games</a>
+            <a href="index.html#reels">Reels</a>
+        </nav>
+        <div class="menu-icon"><i class="fas fa-bars"></i></div>
+    </header>
+
+    <!-- game hero with atmospheric background (zombie apocalypse) -->
+    <section class="game-hero" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'400\' viewBox=\'0 0 800 400\'%3E%3Crect width=\'800\' height=\'400\' fill=\'%231d2b2b\'/%3E%3Ccircle cx=\'200\' cy=\'150\' r=\'50\' fill=\'%233d2b1f\' opacity=\'0.5\'/%3E%3Cpath d=\'M600 200 L650 250 L550 250 Z\' fill=\'%23944e3a\' opacity=\'0.6\'/%3E%3C/svg%3E');">
+        <div class="overlay-gradient"></div>
+        <div class="game-header-content">
+            <span class="badge large">🧟 ZOMBIE APOCALYPSE · ESCAPE</span>
+            <h1 class="glow">DEAD WORLD</h1>
+            <div class="meta-row">
+                <span><i class="fab fa-unity"></i> Unity HDRP</span>
+                <span><i class="fas fa-calendar-alt"></i> 2025</span>
+                <span><i class="fas fa-star"></i> 4.8/5</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- main grid container -->
+    <div class="game-container">
+       
+        <!-- LEFT: MAIN DETAILS + TRAILER -->
+        <div class="game-details-main">
+            
+            <!-- AUTO-PLAY TRAILER (muted, loop) - atmospheric dead world -->
+            <div class="trailer-section">
+                <video class="trailer-video" autoplay muted loop playsinline>
+                    <!-- using same flower video as placeholder; replace with your dead world trailer -->
+                    <source src="assets/Dead World trailer.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="trailer-caption">
+                    <i class="fas fa-skull" style="color: #bc13fe;"></i>
+                    <span><strong>Official Dead World trailer</strong> — escape the infected zone (autoplay)</span>
+                    <span style="margin-left: auto; font-size: 0.85rem;">
+                        <i class="fas fa-volume-mute"></i> muted
+                    </span>
+                </div>
+            </div>
+
+            <h2>🌲 <span class="highlight">Escape the apocalypse</span></h2>
+            <p>
+                <strong>Dead World</strong> throws you into a sprawling rural nightmare. The infection has spread 
+                across hills, dense forests, and abandoned villages. You are not a soldier — you're a survivor 
+                trying to reach the rumored safe zone beyond the mountain pass. No heroes, just hordes.
+            </p>
+            <p>
+                Stealth, scavenging, and speed are your only friends. Every footstep could attract the dead. 
+                Use the environment: hide in village ruins, set traps in the woods, or outrun them through 
+                the winding hills. The undead are relentless, and the night brings even worse creatures.
+            </p>
+
+            <h3>🧟 key escape mechanics</h3>
+            <ul class="feature-list">
+                <li><i class="fas fa-check-circle"></i> Open-world rural map — hills, forests, villages, abandoned farms</li>
+                <li><i class="fas fa-check-circle"></i> Dynamic horde AI: zombies smell blood, track noise</li>
+                <li><i class="fas fa-check-circle"></i> Day/night cycle — nights are pure terror (vision drops)</li>
+                <li><i class="fas fa-check-circle"></i> Craft distractions, barricade doors, find fuel for vehicles</li>
+                <li><i class="fas fa-check-circle"></i> Multiple escape routes: mountain tunnel, old bridge, or river</li>
+            </ul>
+
+            
+
+            <!-- INSTALLATION GUIDE (same style, but adapted) -->
+            <div class="install-guide">
+                <h3><i class="fas fa-download"></i> how to survive (install)</h3>
+                <div class="step">
+                    <span class="step-num">1</span>
+                    <p>Download the <strong>Dead World .zip</strong> from the right panel.</p>
+                </div>
+                <div class="step">
+                    <span class="step-num">2</span>
+                    <p>Extract anywhere — but we suggest a folder named <strong>DeadWorld</strong>.</p>
+                </div>
+                <div class="step">
+                    <span class="step-num">3</span>
+                    <p>Launch <strong>DeadWorld.exe</strong> (admin not required, but recommended for save files).</p>
+                </div>
+                <div class="step-note">
+                    <i class="fas fa-exclamation-triangle"></i> Antivirus may flag the file — it's a false positive. Add exclusion if needed.
+                </div>
+            </div>
+        </div> <!-- end left -->
+
+        <!-- RIGHT SIDEBAR (download + specs) -->
+        <aside class="game-sidebar">
+            <div class="sidebar-card">
+                <h3><i class="fas fa-download"></i> Download Dead World</h3>
+                <p class="price"><span class="highlight">FREE</span> (early access)</p>
+                <a href="https://drive.google.com/file/d/1tpBV-3vKmc2qCzvK-CXXqTyY2nEpUwtZ/view?usp=drive_link" class="btn btn-primary btn-block" download>
+                    <i class="fab fa-windows"></i> Windows build <i class="fas fa-download"></i>
+                </a>
+                <p class="small-text">Version 0.3 · 122 MB · <i class="fas fa-globe"></i></p>
+            </div>
+
+            <div class="sidebar-card specs">
+                <h3><i class="fas fa-desktop"></i> required to escape</h3>
+                <div class="spec-row">
+                    <span>OS:</span> <span>Windows 10/11 (64bit)</span>
+                </div>
+                <div class="spec-row">
+                    <span>CPU:</span> <span>Intel i5 / Ryzen 3</span>
+                </div>
+                <div class="spec-row">
+                    <span>Memory:</span> <span>8GB RAM</span>
+                </div>
+                <div class="spec-row">
+                    <span>Graphics:</span> <span>GTX 960 / R9 280</span>
+                </div>
+                <div class="spec-row">
+                    <span>Storage:</span> <span>1 GB free</span>
+                </div>
+                <div class="spec-row">
+                    <span>DirectX:</span> <span>Version 0.2</span>
+                </div>
+            </div>
+
+            <!-- community rating / extra -->
+            <div class="sidebar-card">
+                <div style="display: flex; justify-content: space-around;">
+                    <span><i class="fas fa-users"></i> 27K+</span>
+                    <span><i class="fas fa-download"></i> 13K</span>
+                    <span><i class="fas fa-skull" style="color: #bc13fe;"></i> brutal</span>
+                </div>
+                <p style="margin-top: 1rem; color: var(--text-muted); font-size: 0.9rem; text-align: center;">
+                    "the forest level is nightmare fuel" — PC Gamer
+                </p>
+            </div>
+        </aside>
+    </div> <!-- end game-container -->
+
+    <footer>
+        <div class="footer-content">
+            <h3>Shaunak's <span class="highlight">ArkLabs</span></h3>
+            <p>Dead World · survive the hills, forests & villages</p>
+            <div class="social-links">
+                <!-- Email -->
+                <a href="mailto:shaunakghosh7@gmail.com" target="_blank" aria-label="email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                
+                <a href="https://github.com/ShaunakGhosh-hub" target="_blank" aria-label="github"><i class="fab fa-github"></i></a>               
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/shaunak_ghosh_/" target="_blank" aria-label="instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://bit.ly/3xgrWpS" target="_blank" aria-label="facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/shaunak-ghosh-04b603324" target="_blank" aria-label="linkedin">
+                    <i class="fab fa-linkedin"></i>
+                </a>    
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ArkLabs — dead world page with autoplay trailer</p>
+        </div>
+    </footer>
+
+    <script>
+        console.log('Dead World — zombie escape page');
+    </script>
+</body>
+</html>

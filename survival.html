@@ -3,87 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Survivor - Download & Install</title>
+    <title>Survivor — trailer & download · ArkLabs</title>
    
+    <!-- fonts & icons (shared) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
    
-    <link rel="stylesheet" href="style.css">
+    <!-- separate CSS for this game page (completely independent) -->
+    <link rel="stylesheet" href="game-page.css">
 </head>
 <body>
 
-
-
-
     <header class="navbar">
-        <a href="index.html" class="logo">Game<span>Verse</span></a>
-        <nav>
+        <a href="index.html" class="logo">Ark<span>Labs</span></a>
+        <nav class="nav-links">
             <a href="index.html">Home</a>
-            <a href="index.html#games">Games</a>
-            <a href="index.html#animations">Animations</a>
+            <a href="index.html#games" class="active">Games</a>
+            <a href="index.html#reels">Reels</a>
         </nav>
+        <div class="menu-icon"><i class="fas fa-bars"></i></div>
     </header>
 
-
-
-
-    <section class="game-hero" style="background-image: url('assets/images/survivor.jpg');">
+    <!-- game hero with title -->
+    <section class="game-hero" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'400\' viewBox=\'0 0 800 400\'%3E%3Crect width=\'800\' height=\'400\' fill=\'%231a1a2e\'/%3E%3Ccircle cx=\'200\' cy=\'150\' r=\'60\' fill=\'%2300f3ff\' opacity=\'0.3\'/%3E%3Cpolygon points=\'500,100 650,200 500,300\' fill=\'%23bc13fe\' opacity=\'0.3\'/%3E%3C/svg%3E');">
         <div class="overlay-gradient"></div>
         <div class="game-header-content">
-            <span class="badge">Action Survival</span>
+            <span class="badge large">🔥 ACTION SURVIVAL</span>
             <h1 class="glow">Survivor</h1>
             <div class="meta-row">
                 <span><i class="fab fa-unity"></i> Unity Engine</span>
-                <span><i class="fas fa-calendar"></i> Released: 2024</span>
-                <span><i class="fas fa-star"></i> 4.7/5 Rating</span>
+                <span><i class="fas fa-calendar-alt"></i> 2025</span>
+                <span><i class="fas fa-star"></i> 4.7/5</span>
             </div>
         </div>
     </section>
 
-
-
-
+    <!-- main grid container: left (trailer + details) + right sidebar -->
     <div class="game-container">
        
+        <!-- LEFT: MAIN DETAILS + TRAILER -->
         <div class="game-details-main">
+            
+            <!-- AUTO-PLAY TRAILER SECTION (muted autoplay) -->
+            <div class="trailer-section">
+                <video class="trailer-video" autoplay muted loop playsinline>
+                    <source src="assets/Survivor trailer.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="trailer-caption">
+                    <i class="fas fa-film"></i>
+                    <span><strong>Official trailer</strong> — 4K cinematic (autoplay · muted)</span>
+                    <span style="margin-left: auto; font-size: 0.85rem;">
+                        <i class="fas fa-volume-mute"></i> muted
+                    </span>
+                </div>
+            </div>
+
             <h2>About the <span class="highlight">Game</span></h2>
             <p>
-                Survivor is an intense action survival game where every second counts.
+                <strong>Survivor</strong> is an intense action survival game where every second counts.
                 You are stranded in a hostile wasteland full of enemies, traps, and environmental dangers.
                 Gather resources, craft weapons, and stay alive as long as possible.
             </p>
             <p>
-                The world changes dynamically—enemy waves grow stronger, the environment evolves,
+                The world changes dynamically — enemy waves grow stronger, the environment evolves,
                 and you must constantly adapt your strategy to avoid being overwhelmed.
             </p>
 
-
-
-
             <h3>Key Features</h3>
             <ul class="feature-list">
-                <li><i class="fas fa-check"></i> Endless survival mode</li>
-                <li><i class="fas fa-check"></i> Wave-based enemy AI</li>
-                <li><i class="fas fa-check"></i> Dynamic day-night cycle</li>
-                <li><i class="fas fa-check"></i> Crafting & resource system</li>
+                <li><i class="fas fa-check-circle"></i> Endless survival mode with leaderboards</li>
+                <li><i class="fas fa-check-circle"></i> Wave-based enemy AI & boss fights</li>
+                <li><i class="fas fa-check-circle"></i> Dynamic day-night cycle</li>
+                <li><i class="fas fa-check-circle"></i> Crafting + resource system (30+ items)</li>
             </ul>
 
 
-
-
-            <h3>Screenshots</h3>
-            <div class="screenshots-grid">
-                <img src="assets/images/survivor.jpg" alt="Gameplay 1">
-                <img src="assets/images/survivor.jpg" alt="Gameplay 2">
-            </div>
-
-
-
-
+            <!-- INSTALLATION GUIDE -->
             <div class="install-guide">
-                <h3><i class="fas fa-cogs"></i> How to Download & Install</h3>
+                <h3><i class="fas fa-download"></i> how to download & install</h3>
                 <div class="step">
                     <span class="step-num">1</span>
                     <p>Click the <strong>Download</strong> button on the right to get the .zip file.</p>
@@ -97,91 +97,88 @@
                     <p>Open the folder and double-click <strong>Survivor.exe</strong> to start the game.</p>
                 </div>
                 <div class="step-note">
-                    <i class="fas fa-info-circle"></i> Windows SmartScreen may warn you — click "More Info" → "Run Anyway".
+                    <i class="fas fa-shield-alt"></i> Windows SmartScreen may warn you — click "More Info" → "Run Anyway".
                 </div>
             </div>
-        </div>
+        </div> <!-- end left -->
 
-
-
-
+        <!-- RIGHT SIDEBAR (download + specs) -->
         <aside class="game-sidebar">
             <div class="sidebar-card">
-                <h3>Download</h3>
-                <p class="price">Free</p>
-                <a href="downloads/Survivor_v1.zip" class="btn btn-primary btn-block" download>
-                    Download for Windows <i class="fas fa-download"></i>
+                <h3><i class="fas fa-download"></i> Download</h3>
+                <p class="price"><span class="highlight">FREE</span></p>
+                <a href="https://drive.google.com/file/d/10qC-SS6aEqfTSCBgImi18Od_dTAIrO1z/view?usp=sharing" class="btn btn-primary btn-block" download>
+                    <i class="fab fa-windows"></i> Windows Build <i class="fas fa-download"></i>
                 </a>
-                <p class="small-text">Version 1.0 | Size: 380MB</p>
+                <p class="small-text">Version 0.2 · 120MB · <i class="fas fa-globe"></i>               
             </div>
-
-
-
 
             <div class="sidebar-card specs">
-                <h3>System Requirements</h3>
+                <h3><i class="fas fa-desktop"></i> System Requirements</h3>
                 <div class="spec-row">
-                    <span>OS:</span> <span>Windows 10/11</span>
+                    <span>OS:</span> <span>Windows 10/11 (64-bit)</span>
                 </div>
                 <div class="spec-row">
-                    <span>Processor:</span> <span>Intel i3 or AMD Equivalent</span>
-                </div>
-                <div class="spec-row">
-                    <span>Memory:</span> <span>4GB RAM</span>
-                </div>
-                <div class="spec-row">
-                    <span>Graphics:</span> <span>NVIDIA GTX 750+</span>
-                </div>
-                <div class="spec-row">
-                    <span>Storage:</span> <span>800MB Available</span>
-                </div>
-            </div>
-        </aside>
-
-
-
-
-    </div>
-
-
-
-
-    <footer>
-        <div class="footer-content">
-            <p>&copy; 2024 Shaunak's GameVerse.</p>
-        </div>
-    </footer>
-
-
-
-
-</body>
-</html>                </div>
-                <div class="spec-row">
-                    <span>Processor:</span> <span>Intel i5 or AMD Equiv</span>
+                    <span>Processor:</span> <span>Intel i3 / AMD FX</span>
                 </div>
                 <div class="spec-row">
                     <span>Memory:</span> <span>4GB RAM</span>
                 </div>
                 <div class="spec-row">
-                    <span>Graphics:</span> <span>NVIDIA GTX 960+</span>
+                    <span>Graphics:</span> <span>NVIDIA GTX 750 / AMD R7</span>
                 </div>
                 <div class="spec-row">
-                    <span>Storage:</span> <span>1GB Available</span>
+                    <span>Storage:</span> <span>800 MB free</span>
+                </div>
+                
+            </div>
+
+            <div class="sidebar-card">
+                <div style="display: flex; justify-content: space-around;">
+                    <span><i class="fas fa-users"></i> 12K+</span>
+                    <span><i class="fas fa-download"></i> 5.2K</span>
+                    <span><i class="fas fa-star" style="color: gold;"></i> 4.7</span>
                 </div>
             </div>
         </aside>
-
-
-    </div>
-
+    </div> <!-- end game-container -->
 
     <footer>
         <div class="footer-content">
-            <p>&copy; 2024 Shaunak's GameVerse.</p>
+            <h3>Shaunak's <span class="highlight">ArkLabs</span></h3>
+            <p>trailer page for Survivor · full game download</p>
+            <div class="social-links">
+                <!-- Email -->
+                <a href="mailto:shaunakghosh7@gmail.com" target="_blank" aria-label="email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                
+                <a href="https://github.com/ShaunakGhosh-hub" target="_blank" aria-label="github"><i class="fab fa-github"></i></a>               
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/shaunak_ghosh_/" target="_blank" aria-label="instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://bit.ly/3xgrWpS" target="_blank" aria-label="facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/shaunak-ghosh-04b603324" target="_blank" aria-label="linkedin">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ArkLabs — survivor page with autoplay trailer</p>
         </div>
     </footer>
 
-
+    <!-- small script (optional) -->
+    <script>
+        console.log('Survivor game page — trailer autoplay (muted)');
+    </script>
 </body>
 </html>
